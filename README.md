@@ -1,0 +1,2 @@
+# slay  od obsidian
+gabut
