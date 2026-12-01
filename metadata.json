@@ -1,0 +1,6 @@
+{
+  "name": "Spire of Obsidian",
+  "description": "A gothic 3D roguelike deckbuilder set in an abyssal dungeon arena with Three.js PBR rendering and UnrealBloom post-processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
